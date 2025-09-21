@@ -1,3 +1,8 @@
+# Licença
+
+Este projeto está licenciado sob uma licença Open Source permissiva. Você pode usar, modificar e distribuir livremente, desde que mantenha os créditos ao autor.
+
+Autor: angualberto
 # Batalhas da Música
 
 Um jogo de batalhas musicais onde o jogador enfrenta desafios rítmicos e chefes musicais!
@@ -13,5 +18,14 @@ Um jogo de batalhas musicais onde o jogador enfrenta desafios rítmicos e chefes
 ## Como jogar
 (Descreva aqui como rodar e jogar o jogo quando o desenvolvimento estiver pronto)
 
-## Créditos
-(Adicione créditos dos recursos e autores)
+## Créditos e Autores
+
+**Autores:**
+- André (desenvolvedor principal)
+- Colaboradores: (adicione nomes aqui)
+
+**Recursos utilizados:**
+- Imagens e sprites: criados por André e colaboradores
+- Sons: arquivos de domínio público ou licenciados para uso em jogos
+
+Se você utilizou recursos de terceiros, adicione os devidos créditos aqui.

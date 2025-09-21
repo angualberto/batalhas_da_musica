@@ -13,13 +13,20 @@ images_data = {
     'projectile_ray.png': 'iVBORw0KGgoAAAANSUhEUgAAABgAAAAwCAYAAABafR3VAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABoSURBVFhH7c5BCQAwDALBv/9p5wCRhB7soCPJPmxtvQCwAgArALACACsAsAIArQBCCYQQCSGQkSAkEAIhAxISkICEBCQEIQkBgRAQGAkBgZBAiAAISwAWEgALCUALzwfcYQT9AlYwEgAAAABJRU5ErkJggg=='
 }
 
-path = "game_assets/images"
-os.makedirs(path, exist_ok=True)
+
+# Novo: salvar nos diretórios corretos do projeto
+save_map = {
+    'hero_idle.png': 'images/hero/hero_idle.png',
+    'note_correct.png': 'images/notes/note_correct.png',
+    'villain_maestro.png': 'images/villain/villain_maestro.png',
+    'projectile_ray.png': 'images/villain/projectile_ray/projectile_ray.png',
+}
 
 for filename, data in images_data.items():
-    image_path = os.path.join(path, filename)
+    image_path = save_map.get(filename, f'images/{filename}')
+    os.makedirs(os.path.dirname(image_path), exist_ok=True)
     with open(image_path, "wb") as f:
         f.write(base64.b64decode(data))
-    print(f"-> Arquivo '{filename}' salvo com sucesso!")
+    print(f"-> Arquivo '{image_path}' salvo com sucesso!")
 
 print("\nProcesso concluído. Todas as imagens foram geradas.")
